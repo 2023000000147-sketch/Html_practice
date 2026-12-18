@@ -1,0 +1,17 @@
+body {
+    
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: black;
+}
+
+.card {
+    background-color: lightgray;
+    width: 300px;
+    padding: 30px;
+    margin: 30px auto;
+}
